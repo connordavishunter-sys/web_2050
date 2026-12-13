@@ -84,14 +84,14 @@
     return;
   }
 
-  fetch('/seek/search-index.json').then(function (r) { return r.json(); }).then(function (index) {
+  fetch((window.W50_BASE || '') + '/seek/search-index.json').then(function (r) { return r.json(); }).then(function (index) {
     var scored = index.map(function (e) { return { e: e, s: score(e) }; })
       .filter(function (x) { return x.s > 0; })
       .sort(function (a, b) { return b.s - a.s || (b.e.date > a.e.date ? 1 : -1); });
 
     var byType = {};
     scored.forEach(function (x) { byType[x.e.type] = (byType[x.e.type] || 0) + 1; });
-    var base = '/seek/search/?q=' + encodeURIComponent(q);
+    var base = (window.W50_BASE || '') + '/seek/search/?q=' + encodeURIComponent(q);
     var chips = ['<a class="' + (type ? '' : 'on') + '" href="' + base + '">All <small>' + scored.length + '</small></a>'];
     Object.keys(LABEL).forEach(function (t) {
       if (byType[t]) chips.push('<a class="' + (type === t ? 'on' : '') + '" href="' + base + '&type=' + t + '">' + LABEL[t] + ' <small>' + byType[t] + '</small></a>');

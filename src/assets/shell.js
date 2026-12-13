@@ -3,6 +3,7 @@
   'use strict';
   var ROUTES = window.W50_ROUTES || {};
   var DOMAINS = window.W50_DOMAINS || [];
+  var B = window.W50_BASE || '';   // site prefix, e.g. "/web_2050" on GitHub Pages
   var body = document.body;
   var $ = function (id) { return document.getElementById(id); };
 
@@ -28,10 +29,10 @@
     try { p = decodeURIComponent(p); } catch (e) { /* keep as typed */ }
     if (ROUTES[p]) return ROUTES[p] + q;
     var domain = p.split('/')[0];
-    if (DOMAINS.indexOf(domain) >= 0) return '/404.html?u=' + encodeURIComponent(s + q);
+    if (DOMAINS.indexOf(domain) >= 0) return B + '/404.html?u=' + encodeURIComponent(s + q);
     // Looks like an address on some other (non-existent) site?
-    if (/^[a-z0-9-]+(\.[a-z0-9-]+)+(\/|$)/.test(p) && !/\s/.test(raw.trim())) return '/404.html?u=' + encodeURIComponent(s + q);
-    return '/seek/search/?q=' + encodeURIComponent(raw.trim());
+    if (/^[a-z0-9-]+(\.[a-z0-9-]+)+(\/|$)/.test(p) && !/\s/.test(raw.trim())) return B + '/404.html?u=' + encodeURIComponent(s + q);
+    return B + '/seek/search/?q=' + encodeURIComponent(raw.trim());
   };
 
   $('w50-address').addEventListener('submit', function (e) {
@@ -116,7 +117,7 @@
       strip.appendChild(a);
     });
     var plus = el('a', 'w50-newtab', '+');
-    plus.href = '/';
+    plus.href = B + '/';
     plus.title = 'New tab';
     plus.addEventListener('click', function () { store.setItem('w50.newtab', '1'); });
     strip.appendChild(plus);
@@ -128,7 +129,7 @@
     if (idx < 0) return;
     tabs.splice(idx, 1);
     if (id !== active) { save(); renderTabs(); return; }
-    if (!tabs.length) { save(); store.setItem('w50.newtab', '1'); location.href = '/'; return; }
+    if (!tabs.length) { save(); store.setItem('w50.newtab', '1'); location.href = B + '/'; return; }
     var next = tabs[Math.min(idx, tabs.length - 1)];
     active = next.id; save();
     location.href = next.url;
