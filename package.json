@@ -1,0 +1,12 @@
+{
+  "name": "web-2050",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A fictional, read-only internet of 2050: a wiki, a social site, a file drop and a search engine.",
+  "scripts": {
+    "build": "node src/build.js",
+    "serve": "python3 -m http.server 8050 -d dist",
+    "dev": "node src/build.js && python3 -m http.server 8050 -d dist"
+  },
+  "engines": { "node": ">=18" }
+}

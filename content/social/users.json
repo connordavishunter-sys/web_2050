@@ -1,0 +1,12 @@
+[
+  { "handle": "mira.okafor", "name": "Mira Okafor", "bio": "Doctor. Biologist. [[wiki:tharsis-2|Tharsis-2]] medical officer. Back on Earth, relearning stairs.", "color": "#d9653b", "joined": "2041-05-02", "location": "London", "verified": true },
+  { "handle": "kenji.arda", "name": "Kenji Arda", "bio": "Pilot, rock nerd, Chief Exploration Advocate @ Halcyon. Mars is for everyone. Tharsis-3 or bust 🚀", "color": "#1f7ae0", "joined": "2039-11-20", "location": "Valparaíso", "verified": true },
+  { "handle": "ilse.varga", "name": "Ilse Varga", "bio": "", "color": "#4a4f5a", "joined": "2044-01-09", "verified": true },
+  { "handle": "tomas.rl", "name": "Tomás Reyes-Lin", "bio": "In memory. Engineer, cook, Saltmere kid. 2014–2049. 🕯️ This account is memorialized.", "color": "#c79a2b", "joined": "2041-03-15", "location": "Ulysses Outpost, Mars" },
+  { "handle": "lucia.reyeslin", "name": "Lucía Reyes-Lin", "bio": "Teacher in Saltmere Heights. Tomás's little sister. Asking questions until someone answers. #continuityact", "color": "#b8457a", "joined": "2042-07-04", "location": "Saltmere Heights" },
+  { "handle": "orbitwatcher", "name": "orbitwatcher", "bio": "Amateur relay & telemetry hobbyist. 3 dishes on a garage roof. I log what I hear. Not a conspiracy account, just a spreadsheet account.", "color": "#2f8f83", "joined": "2040-02-29", "location": "somewhere with clear skies" },
+  { "handle": "beans.on.mars", "name": "beans 🫘 on mars", "bio": "Sol Kitchen fan account. Cooking every Tomás recipe on Earth gravity. #solkitchen", "color": "#e0812f", "joined": "2048-03-01" },
+  { "handle": "saltmere.heights", "name": "Saltmere Heights Council", "bio": "Official account of the Saltmere Heights town council. Formerly Saltmere-by-the-sea. 🌊➡️⛰️", "color": "#3c6e9c", "joined": "2043-06-12", "location": "Saltmere Heights", "verified": true },
+  { "handle": "halcyon", "name": "Halcyon Aerospace", "bio": "Building the road to Mars. Prime contractor, [[wiki:tharsis-2|Tharsis-2]].", "color": "#111827", "joined": "2035-01-01", "location": "Valparaíso", "verified": true },
+  { "handle": "jmd", "name": "Joint Mars Directorate", "bio": "Official account of the [[wiki:joint-mars-directorate|Joint Mars Directorate]]. 19 nations, one planet to explore.", "color": "#7a2e2e", "joined": "2036-09-01", "location": "Toulouse · Nairobi", "verified": true }
+]

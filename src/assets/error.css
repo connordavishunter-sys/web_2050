@@ -1,0 +1,9 @@
+/* In-world 404. */
+body.site-error { background: #eef0f3; }
+.nf { max-width: 620px; margin: 0 auto; padding: 90px 24px; text-align: center; }
+.nf-code { font-size: 96px; font-weight: 200; letter-spacing: -.05em; color: #b4bac5; line-height: 1; }
+.nf h1 { font-size: 24px; font-weight: 600; margin: 14px 0 8px; }
+.nf p { color: #59606d; }
+.nf code { background: #fff; padding: 2px 8px; border-radius: 6px; border: 1px solid #dde1e7; word-break: break-all; }
+.nf a { color: #1c55d6; text-decoration: none; }
+.nf a:hover { text-decoration: underline; }

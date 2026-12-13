@@ -1,0 +1,19 @@
+/* New-tab landing page (outside the fiction: explains the project). */
+body.site-start { background: radial-gradient(1200px 600px at 50% -10%, #2b3a55 0%, #161a21 60%); color: #e7ecf3; }
+.st { max-width: 880px; margin: 0 auto; padding: 64px 24px 56px; }
+.st h1 { font-size: 54px; font-weight: 250; letter-spacing: -.04em; margin: 0; }
+.st-lede { font-size: 19px; color: #b6c0cf; max-width: 640px; }
+.st-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 34px 0; }
+.st-tile {
+  display: flex; flex-direction: column; gap: 2px; padding: 18px;
+  border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08);
+  color: #e7ecf3; text-decoration: none; transition: background .15s, transform .15s;
+}
+.st-tile:hover { background: rgba(255,255,255,.09); transform: translateY(-2px); }
+.st-tile img { width: 34px; height: 34px; margin-bottom: 10px; border-radius: 8px; }
+.st-tile small { color: #8d98aa; font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+.st-tile span { margin-top: 8px; font-size: 14px; color: #b6c0cf; }
+.st-how { padding: 6px 22px 10px; border-radius: 16px; background: rgba(0,0,0,.2); }
+.st-how h2 { font-size: 16px; font-weight: 600; }
+.st-how li { margin-bottom: 6px; color: #c6cfdb; }
+.st-how code { background: rgba(255,255,255,.08); padding: 1px 6px; border-radius: 5px; }
