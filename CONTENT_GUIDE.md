@@ -8,7 +8,7 @@ npm run dev      # build, then serve at http://localhost:8050
 
 **Publishing:** every push to `main` rebuilds the sites and publishes them to GitHub Pages (`.github/workflows/pages.yml`). Pages serves the project from a sub-folder, so that build sets `BASE_PATH=/web_2050`; local builds don't need it.
 
-The story's source of truth is [story/bible.md](story/bible.md): timeline, characters, what really happened, and the clue map. Check it before adding anything that touches the main plot. Never state the "real" answer outright.
+The story's source of truth is [story/bible (SPOILERS).md](<story/bible (SPOILERS).md>) (it gives away the whole plot): timeline, characters, what really happened, and the clue map. Check it before adding anything that touches the main plot. Never state the "real" answer outright.
 
 ## Cross-site links (work everywhere)
 
